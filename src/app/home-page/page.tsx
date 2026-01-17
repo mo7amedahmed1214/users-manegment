@@ -39,7 +39,7 @@ export default function HomePage() {
   return newUsers === null ? (
     <Loading />
   ) : (
-    <section className="ps-4 pe-5 pt-5 w-full ">
+    <section className="ps-4 pe-5 pt-5 w-full overflow-hidden ">
       <section className="bg-white rounded-2xl w-full p-6 flex flex-col gap-6">
         {/* Search */}
         <UserSearch users={users} setNewUsers={setNewUsers} cities={cities} />

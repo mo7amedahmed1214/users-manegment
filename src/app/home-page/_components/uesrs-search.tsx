@@ -43,11 +43,11 @@ export default function UserSearch({ users, setNewUsers, cities }: UserSearchPro
   }, [searchName, searchEmail, selectedCity, users, setNewUsers]);
 
   return (
-    <div className="w-full py-3 flex justify-between items-center gap-5">
+    <div className="w-full py-3 flex flex-col md:flex-row justify-between items-center gap-5">
       {/* Filter */}
       <select
         onChange={(e) => setSelectedCity(e.target.value)}
-        className="py-3 px-2 rounded-md focus:outline-none border-2 border-[#fbebea] border-opacity-40 focus:border-[#fbebea] focus:shadow-lg w-1/3"
+        className="py-3 px-2 rounded-md focus:outline-none border-2 border-[#fbebea] border-opacity-40 focus:border-[#fbebea] focus:shadow-lg w-full md:w-1/3"
       >
         <option value="">All Cities</option>
         {cities.map((city, index) => (
@@ -61,7 +61,7 @@ export default function UserSearch({ users, setNewUsers, cities }: UserSearchPro
       <input
         type="text"
         onChange={(e) => setSearchName(e.target.value)}
-        className="py-3 px-2 rounded-md focus:outline-none border-2 border-[#fbebea] border-opacity-40 focus:border-[#fbebea] focus:caret-[#bf3930] focus:shadow-lg w-1/3"
+        className="py-3 px-2 rounded-md focus:outline-none border-2 border-[#fbebea] border-opacity-40 focus:border-[#fbebea] focus:caret-[#bf3930] focus:shadow-lg w-full md:w-1/3"
         placeholder="Search By Name..."
       />
 
@@ -69,7 +69,7 @@ export default function UserSearch({ users, setNewUsers, cities }: UserSearchPro
       <input
         type="text"
         onChange={(e) => setSearchEmail(e.target.value)}
-        className="py-3 px-2 rounded-md focus:outline-none border-2 border-[#fbebea] border-opacity-40 focus:border-[#fbebea] focus:caret-[#bf3930] focus:shadow-lg w-1/3"
+        className="py-3 px-2 rounded-md focus:outline-none border-2 border-[#fbebea] border-opacity-40 focus:border-[#fbebea] focus:caret-[#bf3930] focus:shadow-lg w-full md:w-1/3"
         placeholder="Search By Email..."
       />
     </div>
